@@ -1,7 +1,7 @@
-Serverkonfiguration:
+=== Serverkonfiguration: ===
 * [[Aliasse (Bukkit)]]
 * [[Exploits beschränken (Paper)]]
 * [[Plugins, Datapacks]]
 
-Server Aufsetzen:
+=== Server Aufsetzen: ===
 * [[Welt erstellen]]
