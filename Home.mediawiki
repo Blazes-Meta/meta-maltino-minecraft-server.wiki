@@ -1,5 +1,7 @@
-Neue Seiten:
+Serverkonfiguration:
 * [[Aliasse (Bukkit)]]
 * [[Exploits beschränken (Paper)]]
-* [[Welt erstellen]]
 * [[Plugins, Datapacks]]
+
+Server Aufsetzen:
+* [[Welt erstellen]]
