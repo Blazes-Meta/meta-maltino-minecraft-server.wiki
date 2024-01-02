@@ -8,6 +8,7 @@
 
 ## Datapacks
 * [[Servertools Datapack|https://modrinth.com/datapack/servertools-datapack]]
+* [[Death items glow|https://www.planetminecraft.com/data-pack/death-items-glow/]]
 ### Worldgen
 * [[Amplified Nether|https://www.planetminecraft.com/data-pack/amplified-nether-1-18/]]
 * [[Continents|https://www.planetminecraft.com/data-pack/continents/]]
