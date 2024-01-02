@@ -7,6 +7,7 @@
 * [[GSit|https://www.spigotmc.org/resources/gsit-modern-sit-seat-and-chair-lay-and-crawl-plugin-1-13-1-20-2.62325/]]
 
 ## Datapacks
+* [[Servertools Datapack|https://modrinth.com/datapack/servertools-datapack]]
 ### Worldgen
 * [[Amplified Nether|https://www.planetminecraft.com/data-pack/amplified-nether-1-18/]]
 * [[Continents|https://www.planetminecraft.com/data-pack/continents/]]
