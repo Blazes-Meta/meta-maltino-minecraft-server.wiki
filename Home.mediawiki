@@ -2,6 +2,7 @@
 * [[Aliasse (Bukkit)]]
 * [[Exploits beschränken (Paper)]]
 * [[Plugins, Datapacks]]
+* [[Branding Anpassung]]
 
 === Server Aufsetzen ===
 * [[Welt erstellen]]
