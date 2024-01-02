@@ -7,6 +7,10 @@
 * [[GSit|https://www.spigotmc.org/resources/gsit-modern-sit-seat-and-chair-lay-and-crawl-plugin-1-13-1-20-2.62325/]]
 
 ## Datapacks
-* [[|]]
-* [[|]]
-* [[|]]
+### Worldgen
+* [[Amplified Nether|https://www.planetminecraft.com/data-pack/amplified-nether-1-18/]]
+* [[Continents|https://www.planetminecraft.com/data-pack/continents/]]
+* [[Incendium|https://www.planetminecraft.com/data-pack/incendium-nether-expansion/]]
+* [[Nullscape|https://www.planetminecraft.com/data-pack/nullscape/]]
+* [[Structory|https://www.planetminecraft.com/data-pack/structory/]]
+* [[Terralith|https://www.planetminecraft.com/data-pack/terralith-overworld-evolved-100-biomes-caves-and-more/]]
