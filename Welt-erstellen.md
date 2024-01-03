@@ -10,4 +10,6 @@ Beim erstellen einer Welt gibt es einen idealen Ablauf:
 4. Server starten, keiner darf beitreten!
 5. Worldgen-Datapacks in `world/datapacks` ablegen
 6. Datenpakete über Konsole aktivieren
-7. Server neustarten
+7. Server stoppen
+8. `world/region/**` entfernen ([MC-243458](https://bugs.mojang.com/browse/MC-243458))
+9. Server starten
