@@ -1,0 +1,9 @@
+* '''Konfiguration'''
+** [[Aliasse (Bukkit)| Aliasse]]
+** [https://luckperms.net/wiki/Home| Berechtigungen (LuckPerms)]
+** [[Branding Anpassung]]
+** [[Exploits beschränken (Paper)| Exploits beschränken]]
+
+* '''Resourcen'''
+** [https://github.com/annhilati/Minecraft/blob/main/doc/minecraft/Color%20Codes.md| Farbcodes]
+** [[Plugins, Datapacks]]
