@@ -1,6 +1,6 @@
 * '''Konfiguration'''
 ** [[Aliasse (Bukkit)| Aliasse]]
-** [https://luckperms.net/wiki/Home| Berechtigungen (LuckPerms)]
+** [https://luckperms.net/wiki/Home Berechtigungen (LuckPerms)]
 ** [[Branding Anpassung]]
 ** [https://essentialsx.net/wiki/Home.html EssentialsX]
 ** [[Exploits beschränken (Paper)| Exploits beschränken]]
