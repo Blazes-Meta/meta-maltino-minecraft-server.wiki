@@ -2,9 +2,9 @@
 ** [[Aliasse (Bukkit)| Aliasse]]
 ** [https://luckperms.net/wiki/Home| Berechtigungen (LuckPerms)]
 ** [[Branding Anpassung]]
-** [https://essentialsx.net/wiki/Home.html| EssentialsX]
+** [https://essentialsx.net/wiki/Home.html EssentialsX]
 ** [[Exploits beschränken (Paper)| Exploits beschränken]]
 
 * '''Resourcen'''
-** [https://github.com/annhilati/Minecraft/blob/main/doc/minecraft/Color%20Codes.md | Farbcodes]
+** [https://github.com/annhilati/Minecraft/blob/main/doc/minecraft/Color%20Codes.md Farbcodes]
 ** [[Plugins, Datapacks]]
