@@ -10,3 +10,6 @@
 === '''Resourcen''' ===
 * [https://github.com/annhilati/Minecraft/blob/main/doc/minecraft/Color%20Codes.md Farbcodes]
 * [[Plugins, Datapacks]]
+
+=== '''Anleitungen''' ===
+* [[Welt erstellen]]
