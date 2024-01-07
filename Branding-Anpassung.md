@@ -1,7 +1,7 @@
 ## Dynmap
-in `plugins/dynmap/configuration.txt`:
+- `plugins/dynmap/configuration.txt`:
 ```yaml
 # Titel der Webpage
 webpage-title: ""
 ```
-`/plugins/dynmap/web/icons/**`
+- `/plugins/dynmap/web/icons/**`
