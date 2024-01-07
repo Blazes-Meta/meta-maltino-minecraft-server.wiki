@@ -1,11 +1,13 @@
-* '''Konfiguration'''
-** [[Aliasse (Bukkit)| Aliasse]]
-** [https://luckperms.net/wiki/Home Berechtigungen (LuckPerms)]
-** [[Branding Anpassung]]
-** [https://docs.discordsrv.com/master/ DiscordSRV]
-** [https://essentialsx.net/wiki/Home.html EssentialsX]
-** [[Exploits beschränken (Paper)| Exploits beschränken]]
+=== '''Konfiguration''' ===
+* [[Aliasse (Bukkit)| Aliasse]]
+* [[Branding Anpassung]]
+* [[Exploits beschränken (Paper)| Exploits beschränken]]
 
-* '''Resourcen'''
-** [https://github.com/annhilati/Minecraft/blob/main/doc/minecraft/Color%20Codes.md Farbcodes]
-** [[Plugins, Datapacks]]
+==== '''Plugins''' ====
+* [https://luckperms.net/wiki/Home LuckPerms]
+* [https://docs.discordsrv.com/master/ DiscordSRV]
+* [https://essentialsx.net/wiki/Home.html EssentialsX]
+
+=== '''Resourcen''' ===
+* [https://github.com/annhilati/Minecraft/blob/main/doc/minecraft/Color%20Codes.md Farbcodes]
+* [[Plugins, Datapacks]]
