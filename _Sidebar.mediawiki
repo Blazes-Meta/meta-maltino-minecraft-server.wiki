@@ -3,9 +3,9 @@
 * [[Branding Anpassung]]
 * [[Exploits beschränken (Paper)| Exploits beschränken]]
 * '''Plugins'''
-** [https://luckperms.net/wiki/Home LuckPerms]
 ** [https://docs.discordsrv.com/master/ DiscordSRV]
 ** [https://essentialsx.net/wiki/Home.html EssentialsX]
+** [https://luckperms.net/wiki/Home LuckPerms]
 
 === '''Resourcen''' ===
 * [https://github.com/annhilati/Minecraft/blob/main/doc/minecraft/Color%20Codes.md Farbcodes]
