@@ -12,5 +12,8 @@ webpage-title: ""
 # Servername
 header-footer:
   header:
+  - <#FFFFFF>&m                                                </#FFFF00>
   - '&3&lMinecraft Server'
+  footer:
+  - <#FFFFFF>&m                                                </#FFFF00>
 ```
