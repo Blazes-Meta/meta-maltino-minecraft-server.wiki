@@ -6,6 +6,7 @@
 * [[EnhancedEnchants|https://www.spigotmc.org/resources/enhancedenchants.87089/]]
 * [[EssentialsX|https://essentialsx.net]]
 * [[GSit|https://www.spigotmc.org/resources/gsit-modern-sit-seat-and-chair-lay-and-crawl-plugin-1-13-1-20-2.62325/]]
+* [[LuckPerms|https://luckperms.net]]
 
 ## Datapacks
 * [[Servertools Datapack|https://modrinth.com/datapack/servertools-datapack]]
