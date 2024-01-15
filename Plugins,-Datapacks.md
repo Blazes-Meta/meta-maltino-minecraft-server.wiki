@@ -1,4 +1,5 @@
 ## Plugins
+* [[BetterMessages|https://modrinth.com/plugin/bettermessages]]
 * [[CraftEnhance|https://www.spigotmc.org/resources/1-9-1-20-custom-recipes-and-crafting-craftenhance.65058/]]
 * [[Custom Wings|https://www.spigotmc.org/resources/customwings-1-13-1-20-1-opensource.59912/]], [[Image To Text Programm für Custom Wings|https://github.com/NoahOrtega/PixToText]]
 * [[DropHeads|https://dev.bukkit.org/projects/dropheads]]
