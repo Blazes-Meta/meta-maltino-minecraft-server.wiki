@@ -1,8 +1,16 @@
-=== Serverkonfiguration ===
-* [[Aliasse (Bukkit)]]
-* [[Exploits beschränken (Paper)]]
-* [[Plugins, Datapacks]]
+=== '''Konfiguration''' ===
+* [[Aliasse (Bukkit)| Aliasse]]
 * [[Branding Anpassung]]
+* [[Exploits beschränken (Paper)| Exploits beschränken]]
+* '''Plugins'''
+** [https://docs.discordsrv.com/master/ DiscordSRV]
+** [https://essentialsx.net/wiki/Home.html EssentialsX]
+** [https://luckperms.net/wiki/Home LuckPerms]
+** [https://github.com/NEZNAMY/TAB/wiki TAB]
 
-=== Server Aufsetzen ===
+=== '''Resourcen''' ===
+* [https://github.com/annhilati/Minecraft/blob/main/doc/minecraft/Color%20Codes.md Farbcodes]
+* [[Plugins, Datapacks]]
+
+=== '''Anleitungen''' ===
 * [[Welt erstellen]]
